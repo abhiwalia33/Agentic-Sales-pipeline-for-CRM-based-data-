@@ -5,7 +5,7 @@
 
 ```
 crm-sales-analyst/
-  SKILL.md  README.md
+  SKILL.md  README.md  LICENSE (MIT)
   scripts/  references/  tests/ (fixtures, test_*.py, e2e_transcript.md)
 ```
 
@@ -35,10 +35,10 @@ did not guess them. These points are open:
    (for example a top-level folder vs. files at the root of the zip).
 2. Which `SKILL.md` frontmatter fields they require or allow beyond `name` and
    `description` (version, author, license, tags, icon, compatibility).
-3. Whether they need a separate `LICENSE` file, and which licences they accept.
-   No licence is included yet.
-4. Whether `tests/` (and the e2e transcript, which contains local file paths) should
-   ship in the listing or be stripped.
+3. Which licences they accept. An MIT `LICENSE` is included; whether they require a
+   specific licence or a licence field in the frontmatter is unknown.
+4. Whether `tests/` (including the e2e transcript, whose home-directory paths are
+   redacted) should ship in the listing or be stripped.
 5. How they declare runtime dependencies (here: Python ≥ 3.10 and `pandas`), and
    whether pandas is allowed in their security scan.
 6. What their security scan checks, and whether it flags `sqlite3` or a test

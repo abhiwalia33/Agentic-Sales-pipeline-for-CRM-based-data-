@@ -21,7 +21,8 @@ and pandas, and no API key.
    - every distinct stage value: open / won / lost, and the pipeline order of the open stages;
    - currency: which currency bare amounts are in, and whether to convert (rates must come from the user);
    - low-confidence roles, the duplicate key, and the as-of date for "stalled".
-3. **Wait** for the answers. Write them into `mapping.json`, then set `"confirmed": true`.
+3. **Wait** for the answers. Write them into `mapping.json` by editing the file directly with the
+   Edit tool. Don't write helper scripts to change it. Then set `"confirmed": true`.
    The format is in `references/mapping_schema.md`.
 4. **Build.** `python scripts/build_warehouse.py --input <file.csv> --mapping .crm_skill/mapping.json`
    If it refuses, relay the reason and ask the user. Do not work around it.

@@ -40,3 +40,19 @@ def test_references_exist_and_define_metrics():
     for key in ("confirmed", "date_formats", "resolved_ambiguities", "stages",
                 "amount_style", "default_currency", "fx_rates", "duplicate_key"):
         assert key in schema, key
+
+
+def test_license_is_mit():
+    text = _read("LICENSE")
+    assert text.startswith("MIT License") and "WITHOUT WARRANTY OF ANY KIND" in text
+
+
+def test_skill_md_says_edit_mapping_directly():
+    text = _read("SKILL.md")
+    assert "Edit tool" in text and "mapping.json" in text
+
+
+def test_e2e_transcript_redacted_and_annotated():
+    text = _read("tests/e2e_transcript.md")
+    assert "pre-supplied by the test prompt" in text and "**Redaction:**" in text
+    assert "abhin" not in text.lower(), "home-directory paths must be redacted"
