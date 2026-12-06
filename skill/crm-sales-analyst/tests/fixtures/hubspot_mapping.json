@@ -1,0 +1,37 @@
+{
+  "confirmed": true,
+  "_comment": "Stands in for the user's answers to profile_csv.py's questions on hubspot_style.csv.",
+  "source_file": "hubspot_style.csv",
+  "encoding": "utf-8-sig",
+  "delimiter": ",",
+  "synthetic": false,
+  "columns": {
+    "deal_id": "Record ID", "deal_name": "Deal Name", "company": null, "owner": "Deal owner",
+    "stage": "Deal Stage", "amount": "Amount", "currency": null,
+    "created_date": "Create Date", "close_date": "Close Date",
+    "last_activity_date": "Last Activity Date", "source": "Original Source", "notes": "Notes"
+  },
+  "ignored_columns": ["Contact Email"],
+  "pii_columns": ["Deal owner", "Contact Email", "Notes"],
+  "date_formats": {
+    "created_date": ["%m/%d/%Y"], "close_date": ["%m/%d/%Y"], "last_activity_date": ["%m/%d/%Y"]
+  },
+  "resolved_ambiguities": {},
+  "amount_style": {"decimal": ".", "thousands": ",", "currency_symbols": {"$": "USD"}},
+  "default_currency": null,
+  "base_currency": null,
+  "fx_rates": {},
+  "stages": {
+    "Appointment scheduled": {"status": "open", "order": 1},
+    "Qualified to buy": {"status": "open", "order": 2},
+    "Presentation scheduled": {"status": "open", "order": 3},
+    "Decision maker bought-in": {"status": "open", "order": 4},
+    "Contract sent": {"status": "open", "order": 5},
+    "Closed won": {"status": "won", "order": null},
+    "Closed lost": {"status": "lost", "order": null}
+  },
+  "duplicate_key": ["deal_id"],
+  "as_of_date": "2026-11-30",
+  "stalled_days": 30,
+  "stalled_age_days": 90
+}

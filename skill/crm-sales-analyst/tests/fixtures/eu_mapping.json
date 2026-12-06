@@ -1,0 +1,33 @@
+{
+  "confirmed": true,
+  "_comment": "Stands in for the user's answers to profile_csv.py's questions on eu_style.csv.",
+  "source_file": "eu_style.csv",
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "synthetic": false,
+  "columns": {
+    "deal_id": "ID", "deal_name": null, "company": "Société", "owner": "Commercial",
+    "stage": "Étape", "amount": "Montant", "currency": null,
+    "created_date": "Date de création", "close_date": "Date de clôture",
+    "last_activity_date": null, "source": "Source", "notes": null
+  },
+  "ignored_columns": [],
+  "pii_columns": ["Commercial"],
+  "date_formats": {"created_date": ["%d/%m/%Y"], "close_date": ["%d/%m/%Y"]},
+  "resolved_ambiguities": {},
+  "amount_style": {"decimal": ",", "thousands": ".", "currency_symbols": {"€": "EUR"}},
+  "default_currency": null,
+  "base_currency": null,
+  "fx_rates": {},
+  "stages": {
+    "Qualification": {"status": "open", "order": 1},
+    "Proposition": {"status": "open", "order": 2},
+    "Négociation": {"status": "open", "order": 3},
+    "Gagné": {"status": "won", "order": null},
+    "Perdu": {"status": "lost", "order": null}
+  },
+  "duplicate_key": ["deal_id"],
+  "as_of_date": "2026-11-30",
+  "stalled_days": 30,
+  "stalled_age_days": 90
+}
