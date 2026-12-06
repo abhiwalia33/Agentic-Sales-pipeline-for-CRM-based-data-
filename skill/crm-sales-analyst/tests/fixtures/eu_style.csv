@@ -1,0 +1,13 @@
+ID;Société;Commercial;Étape;Montant;Date de création;Date de clôture;Source
+E01;Alpha SARL;Léa Martin;Gagné;1.234,56 €;15/01/2026;20/02/2026;Salon
+E02;Beta SA;Hugo Bernard;Gagné;12.500,00 €;03/02/2026;30/03/2026;Partenaire
+E03;Gamma GmbH;Léa Martin;Perdu;8.000,00 €;10/02/2026;15/04/2026;Web
+E04;Delta AG;Hugo Bernard;Gagné;2.500,00 CHF;05/03/2026;25/04/2026;Partenaire
+E05;Epsilon SRL;Léa Martin;Proposition;15.750,50 €;01/09/2026;;Web
+E06;Zeta BV;Hugo Bernard;Négociation;40.000,00 €;20/10/2026;;Salon
+E07;Eta SAS;Léa Martin;Qualification;3.300,00 €;12/11/2026;;Web
+E08;Theta Oy;Hugo Bernard;Perdu;6.200,00 €;07/04/2026;19/05/2026;Web
+E09;Iota AB;Léa Martin;Proposition;9.999,99 €;22/06/2026;;Partenaire
+E10;Kappa NV;Hugo Bernard;Qualification;;28/10/2026;;Salon
+E11;Lambda KG;Léa Martin;Négociation;7.000,00 CHF;14/07/2026;;Partenaire
+E12;Mu SpA;Hugo Bernard;Gagné;980,00 €;18/08/2026;30/09/2026;Web
